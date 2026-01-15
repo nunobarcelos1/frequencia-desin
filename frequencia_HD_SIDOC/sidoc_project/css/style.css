@@ -1,0 +1,250 @@
+:root {
+  --bg: #f3f3f3;
+  --card: #ffffff;
+  --text: #222;
+  --accent: #0055aa;
+  --accent-soft: #e0ecff;
+  --border: #d0d0d0;
+  --danger-bg: #ffe5e5;
+}
+
+:root[data-theme="dark"] {
+  --bg: #1a1a1a;
+  --card: #2a2a2a;
+  --text: #eaeaea;
+  --accent: #4da3ff;
+  --accent-soft: #2a3a55;
+  --border: #444;
+  --danger-bg: #552222;
+}
+
+/* BASE */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* TOPO */
+#theme-toggle {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  margin-left: 1rem;
+}
+
+.topbar {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1rem;
+  padding: .7rem 1.5rem;
+  background: var(--card);
+  border-bottom: 2px solid var(--accent);
+  font-size: .9rem;
+}
+
+.topbar-right {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+}
+
+/* LAYOUT PRINCIPAL */
+
+.page-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.2rem;
+  padding: 1.2rem;
+  align-items: start;
+}
+
+/* CARTÕES */
+
+.card {
+  background: var(--card);
+  border-radius: 6px;
+  padding: .9rem;
+  border: 1px solid var(--border);
+  display: grid;
+  gap: .6rem;
+  height: 100%;
+}
+
+.card h2,
+.card h3 {
+  margin: 0;
+  padding-bottom: .2rem;
+  font-size: 1rem;
+}
+
+/* AJUSTE ESPECÍFICO PARA A PRIMEIRA SECÇÃO */
+
+.card:first-child h2 {
+  margin-bottom: 0;
+}
+
+.card:first-child .small-info {
+  margin-bottom: 0;
+}
+
+.small-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .8rem;
+  font-size: .8rem;
+  color: #555;
+  margin-bottom: .1rem;
+}
+
+/* TABELAS UNIFICADAS */
+
+.data-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: .8rem;
+  margin-top: 0;
+}
+
+.data-table th,
+.data-table td {
+  border: 1px solid var(--border);
+  padding: .28rem .35rem;
+  text-align: left;
+  word-wrap: break-word;
+  line-height: 1.15rem;
+}
+
+.data-table thead {
+  background: var(--accent-soft);
+}
+
+.data-table.compact th,
+.data-table.compact td {
+  padding: .2rem .3rem;
+}
+
+.row-alerta {
+  background: var(--danger-bg);
+}
+
+/* SUMÁRIO */
+
+.sumario-grid {
+  display: grid;
+  grid-template-rows: auto auto auto;
+  gap: .5rem;
+}
+
+.programa-lista {
+  margin: 0;
+  padding-left: 1.1rem;
+  font-size: .8rem;
+}
+
+.sumario-texto textarea {
+  width: 100%;
+  resize: vertical;
+  font-family: inherit;
+  font-size: .8rem;
+  padding: .35rem;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: #fafafa;
+}
+
+.estado-aula {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: .2rem;
+  font-size: .8rem;
+}
+
+.estado-aula select {
+  font-size: .8rem;
+}
+
+/* AÇÕES */
+
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  justify-content: flex-end;
+}
+
+.acoes button {
+  font-size: .75rem;
+  padding: .25rem .5rem;
+  border-radius: 4px;
+  border: 1px solid var(--accent);
+  background: #fff;
+  cursor: pointer;
+}
+
+.acoes .primario {
+  background: var(--accent);
+  color: #fff;
+}
+
+/* ALUNOS */
+
+.data-table.alunos td:nth-child(1),
+.data-table.alunos td:nth-child(2) {
+  width: 2.2rem;
+}
+
+.data-table.alunos td:nth-child(4) {
+  text-align: center;
+}
+
+/* NOTA */
+
+.nota-footer {
+  font-size: .75rem;
+  color: #555;
+  margin: 0;
+}
+
+/* RODAPÉ */
+
+.rodape {
+  margin-top: 1rem;
+  padding: .6rem 1.5rem;
+  background: var(--card);
+  border-top: 2px solid var(--accent);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: .75rem;
+}
+
+.logos {
+  display: flex;
+  gap: .7rem;
+  flex-wrap: wrap;
+}
+
+/* RESPONSIVO – TELEMÓVEL */
+
+@media (width < 900px) {
+  .page-grid {
+    grid-template-columns: 1fr;
+    gap: .8rem;
+    padding: .8rem;
+  }
+
+  .card {
+    padding: .6rem;
+    gap: .4rem;
+  }
+}

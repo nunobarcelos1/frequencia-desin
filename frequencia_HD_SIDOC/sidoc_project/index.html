@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIDoc – Registo de Aula</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-left">
+    <strong>SIDoc</strong> – Serviço de Informação dos Docentes
+  </div>
+  <div class="topbar-right">
+    <span>Utilizador: Paulo Figueiredo</span>
+    <span>Ano Letivo: 2025/2026</span>
+  </div>
+  <button id="theme-toggle" title="Alternar tema">🌙</button>
+
+</header>
+
+<main class="page-grid">
+
+  <!-- COLUNA 1: CALENDÁRIO / AULAS -->
+  <section class="card">
+    <h2>Calendário de Aulas</h2>
+    <div class="small-info">
+      <span>Unidade Curricular: Design Hipermédia_CTeSP_TPSI</span>
+      <span>Ano: 2025/2026</span>
+    </div>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Aula Nº</th>
+          <th>Tema</th>
+          <th>Data</th>
+          <th>Hora</th>
+          <th>Sala</th>
+          <th>Tipo</th>
+          <th>Estado</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Introdução ao Design Hipermédia</td>
+          <td>2025-02-20</td>
+          <td>18:00–20:00</td>
+          <td>Sala 21</td>
+          <td>TP</td>
+          <td>M</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>HTML e Estrutura</td>
+          <td>2025-02-27</td>
+          <td>18:00–20:00</td>
+          <td>Sala 21</td>
+          <td>TP</td>
+          <td>M</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>CSS e Layout</td>
+          <td>2025-03-06</td>
+          <td>18:00–20:00</td>
+          <td>Sala 21</td>
+          <td>TP</td>
+          <td>M</td>
+        </tr>
+        <tr class="row-alerta">
+          <td>4</td>
+          <td>Prova</td>
+          <td>2025-03-13</td>
+          <td>18:00–20:00</td>
+          <td>Sala 21</td>
+          <td>Prova</td>
+          <td>M</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- COLUNA 2: SUMÁRIO + TÓPICOS -->
+  <section class="card">
+    <h2>Sumário da Aula</h2>
+
+    <div class="small-info">
+      <span>Data: 2025-03-13</span>
+      <span>Semana: 20 / 46</span>
+      <span>Tipo de Aula: Trabalho</span>
+    </div>
+
+    <div class="sumario-grid">
+      <div>
+        <h3>Programa</h3>
+        <ul class="programa-lista">
+          <li>Princípios de design hipermédia</li>
+          <li>Desenvolvimento em linguagens de apresentação</li>
+          <li>Prototipagem de marcas semânticas</li>
+          <li>Desenvolvimento em linguagens de formatação</li>
+          <li>Configuração de ambiente de desenvolvimento</li>
+          <li>Manipulação de DOM com JavaScript</li>
+          <li>Princípios de UX/UI</li>
+          <li>Implementação de um website</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Tópicos associados no sumário</h3>
+        <table class="data-table compact">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Tópico</th>
+              <th>Selecionado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Princípios de design hipermédia</td>
+              <td>✔</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>Desenvolvimento em linguagens de apresentação</td>
+              <td>✔</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Princípios de UX/UI</td>
+              <td>✔</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Implementação de um website</td>
+              <td>✔</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="sumario-texto">
+        <h3>Sumário / Observações</h3>
+        <textarea rows="4" placeholder="Ensaio teórico-prático sobre implementação de layout responsivo em HTML e CSS."></textarea>
+        <div class="estado-aula">
+          <label>
+            Estado da aula:
+            <select>
+              <option>Lecionada</option>
+              <option>Não lecionada</option>
+              <option>Adiada</option>
+            </select>
+          </label>
+          <span>Utilizador: Marco Olim</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="acoes">
+      <button>Imprimir folha de presenças</button>
+      <button>Registo de assiduidade</button>
+      <button class="primario">Guardar sumário e estado da aula</button>
+    </div>
+  </section>
+
+  <!-- COLUNA 3: ASSIDUIDADE -->
+  <section class="card">
+    <h2>Registo de Assiduidade</h2>
+    <div class="small-info">
+      <span>Turma: TPSI</span>
+      <span>Data: 2025-03-13</span>
+    </div>
+
+    <table class="data-table alunos">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Nº</th>
+          <th>Nome</th>
+          <th>Presença</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>217347</td>
+          <td>Ana Isabel Costa</td>
+          <td>✔</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>201512</td>
+          <td>Alfredo José Quintela Varela</td>
+          <td>✔</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>217678</td>
+          <td>Ana Filipa Figueiredo Monteiro da Luz</td>
+          <td>✔</td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>217674</td>
+          <td>Carla Manuela Alves Vidal</td>
+          <td>○</td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>217623</td>
+          <td>Erica Isabel Vieira Vieira</td>
+          <td>✔</td>
+        </tr>
+        <tr>
+          <td>6</td>
+          <td>200544</td>
+          <td>Francisco José Henriques</td>
+          <td>○</td>
+        </tr>
+        <tr>
+          <td>7</td>
+          <td>217624</td>
+          <td>Francisco Daniel Antão Couceiro</td>
+          <td>✔</td>
+        </tr>
+        <tr>
+          <td>8</td>
+          <td>216813</td>
+          <td>Henrique Martins da Luz</td>
+          <td>✔</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p class="nota-footer">
+      Pode editar por agora apenas os tempos de entrada dos alunos em falta.
+    </p>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div>
+    © 2008–2025 Universidade da Madeira – Gabinete de Desenvolvimento de Aplicações
+  </div>
+  <div class="logos">
+    <span>Madeira 2030</span>
+    <span>Região Autónoma da Madeira</span>
+    <span>Portugal 2030</span>
+    <span>União Europeia</span>
+  </div>
+</footer>
+<script>
+  const toggleBtn = document.getElementById("theme-toggle");
+  const html = document.documentElement;
+
+  function updateIcon() {
+    toggleBtn.textContent = html.getAttribute("data-theme") === "dark" ? "☀️" : "🌙";
+  }
+
+  toggleBtn.onclick = () => {
+    const isDark = html.getAttribute("data-theme") === "dark";
+    html.setAttribute("data-theme", isDark ? "light" : "dark");
+    updateIcon();
+  };
+
+  // Inicializa com tema claro
+  html.setAttribute("data-theme", "light");
+  updateIcon();
+</script>
+
+</body>
+</html>
